@@ -81,7 +81,7 @@ Install matplotlib if necessary.
 - Primary analysis: Python 3.13.15, scikit-learn 1.6.1, XGBoost 3.4.1 and SHAP 0.52.0. Exact versions of other primary dependencies were not recorded.
 - Supplementary analyses: Python 3.12.16, NumPy 2.3.5, pandas 2.2.3 and scikit-learn 1.8.0.
 - The notebook was adapted from the original Colab code without changing the modeling logic, splits, hyperparameters or thresholds.
-- The extraction script and supplementary analyses were run against the original supplied files. The adapted primary notebook was syntax-checked but has not been independently rerun in full. Rerun it before publication. Results may vary slightly across software versions and platforms.
+- The extraction script and supplementary analyses were run against the original analysis files. The adapted primary notebook was rerun in full in Google Colab using Python 3.13.18 and the same model-library versions. The reported performance metrics, bootstrap confidence intervals and SHAP results matched the original run. Individual predictions differed only at floating-point precision. The export filenames were subsequently updated without changing the analysis. Results may vary slightly across software versions and platforms.
 - Columns named `PR_AUC` in the original exports represent average precision (AP), calculated using `average_precision_score`.
 - Additional paired comparisons were exploratory, with unadjusted confidence intervals. Repeated cross-validation sensitivity analyses were descriptive and restricted to the development dataset.
 
