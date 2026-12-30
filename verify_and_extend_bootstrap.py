@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split, StratifiedKFold
 from sklearn.metrics import roc_auc_score, average_precision_score, brier_score_loss, roc_curve, confusion_matrix, accuracy_score, balanced_accuracy_score, f1_score, precision_score, recall_score
 
 parser=argparse.ArgumentParser(description='Verify archived predictions and compute additional paired stratified bootstrap comparisons. No models are trained.')
-parser.add_argument('archive',help='Path to original GC_IEEE_Explainable_ML_Analysis_Final.zip')
+parser.add_argument('archive',help='Path to original GC_Tumor_Marker_ML_Analysis_Final.zip')
 parser.add_argument('--output',default='paired_audit',help='Directory for aggregate analysis outputs')
 args=parser.parse_args();out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
 z=ZipFile(args.archive)
