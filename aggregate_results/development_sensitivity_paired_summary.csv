@@ -1,0 +1,5 @@
+Comparison,Mean_delta_AUC,SD_delta_between_repeat_means,Min_repeat_mean_delta,Max_repeat_mean_delta,Positive_folds_of_50,Positive_repeat_means_of_10
+Combined (including demographics) minus Routine (including demographics),0.008387468768018467,0.0042279016162628195,0.0019546415529502425,0.015331539496444325,41,10
+Combined without demographics minus Routine labs only,0.012277339996156059,0.0034472648513472408,0.007670574668460506,0.016922929079377334,42,10
+Routine (including demographics) minus Demographics only,0.0562103594080338,0.005166374676687735,0.04761675956179121,0.06444455122044974,50,10
+Combined (including demographics) minus Combined without demographics,0.04398616182971363,0.004914409406060132,0.03664424370555448,0.049771285796655775,50,10

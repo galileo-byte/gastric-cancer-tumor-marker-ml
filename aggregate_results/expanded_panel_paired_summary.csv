@@ -1,0 +1,5 @@
+Comparison,Mean_delta_AUC,SD_between_repeat_mean_deltas,Min_repeat_mean_delta,Max_repeat_mean_delta,Positive_folds_of_50,Positive_repeat_means_of_10
+Combined (20 variables) minus Routine (16 variables),0.008387468768018467,0.0042279016162628195,0.0019546415529502425,0.015331539496444325,41,10
+Expanded combined (22 variables) minus Expanded routine (18 variables),0.008722083413415354,0.0043640634401740435,0.001447241975783231,0.015221987315010566,38,10
+Expanded routine (18 variables) minus Routine (16 variables),0.002774360945608294,0.0009632528154814348,0.0010763021333845212,0.0041860465116279055,37,10
+Expanded combined (22 variables) minus Combined (20 variables),0.003108975591005181,0.0013344522818665436,0.000832212185277692,0.0047088218335575634,33,10
