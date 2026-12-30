@@ -1,7 +1,7 @@
 gastric_cancer_709_analysis_ready.csv
 *.pdf
 *.zip
-GC_IEEE_Explainable_ML_Analysis/
+GC_Tumor_Marker_ML_Analysis/
 01_ANALYSIS_DATASET_N704.csv
 02_TRAIN_TEST_SPLIT_ASSIGNMENTS.csv
 09_TRAINING_OOF_PREDICTIONS.csv
